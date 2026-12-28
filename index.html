@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e5e7eb">
+  <meta name="description" content="Portafolio de Alan Rodrigo Leaños. Desarrollo full-stack, interfaces y datos desde ESCOM-IPN, Ciudad de México.">
+  <title>Alan Rodrigo Leaños — Desarrollo de software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')==='dark'?'dark':'light'}catch{document.documentElement.dataset.theme='light'}</script>
+  <link rel="stylesheet" href="portfolio-v5.css">
+  <link rel="stylesheet" href="flujo-fondo.css">
+  <script src="portfolio-v5.js" defer></script>
+  <script src="flujo-fondo.js" defer></script>
+</head>
+<body class="flow-bg">
+  <canvas class="bg-canvas" id="bgCanvas" aria-hidden="true"></canvas>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Alan Rodrigo Leaños, ir al inicio"><span class="brand-name">Alan Rodrigo Leaños<small>Desarrollo de software</small></span></a>
+      <nav class="main-nav" aria-label="Navegación principal"><a href="#proyectos">Proyectos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+      <div class="header-controls">
+        <button class="header-control language-control" id="languageToggle" type="button" aria-label="Change language to English" title="English">EN</button>
+        <button class="header-control theme-control" id="themeToggle" type="button" aria-label="Activar modo oscuro" title="Modo oscuro"><span id="themeIcon" aria-hidden="true">☾</span><span id="themeLabel">Oscuro</span></button>
+        <a class="header-github" href="https://github.com/AlanRLG" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub de Alan Rodrigo Leaños">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+  </header>
+
+  <main id="contenido">
+    <div class="flow-world" id="flowWorld" aria-hidden="true">
+      <svg class="flow-waves" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 755 C210 670 315 885 540 800 S790 685 995 760 S1300 660 1600 605 V900 H0Z"/>
+        <path d="M0 850 C260 720 380 900 670 825 S1020 870 1220 760 S1450 745 1600 700 V900 H0Z"/>
+      </svg>
+      <svg class="flow-map" id="flowMap" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <g id="flowLanes"></g>
+        <path class="flow-route-base" id="flowRouteBase"/>
+        <path class="flow-route-stream" id="flowRouteStream"/>
+        <path class="flow-route-progress" id="flowRouteProgress"/>
+        <g id="flowBranches"></g>
+        <g id="flowNodes"></g>
+        <circle class="flow-position" id="flowPosition" r="7"/>
+      </svg>
+    </div>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="hello">Hola, soy Rodri <span aria-hidden="true">✳</span></p>
+        <h1 id="hero-title">Alan<br>Rodrigo<br><em>Leaños.</em></h1>
+        <p class="hero-statement">Construyo software que conecta <strong>ideas, interfaces y datos.</strong></p>
+        <p class="hero-description">Estudio Ingeniería en Sistemas Computacionales en ESCOM-IPN. Me interesan los productos web que resuelven problemas concretos y se sienten bien al usarlos.</p>
+        <div class="hero-actions"><a class="action action-primary" href="#proyectos">Conoce mi trabajo <span aria-hidden="true">↘</span></a><a class="action action-text" href="#contacto">Hablemos <span aria-hidden="true">↗</span></a></div>
+        <p class="availability"><span class="availability-dot" aria-hidden="true"></span>Disponible para prácticas o un rol de medio tiempo · CDMX</p>
+      </div>
+      <div class="hero-art">
+        <span class="hero-outline" aria-hidden="true">R</span>
+        <div class="portrait-frame"><img src="assets/alan-retrato.jpg" width="522" height="391" alt="Alan Rodrigo Leaños con camiseta blanca frente a un fondo azul y magenta" fetchpriority="high"></div>
+        <div class="portrait-label"><span>01 / PERSONA</span><strong>Curioso por naturaleza.<br>Ingeniero en proceso.</strong></div>
+        <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="work shell" id="proyectos" aria-labelledby="work-title">
+      <div class="work-heading"><div><p class="section-note">Trabajo seleccionado</p><h2 id="work-title">Proyectos con<br><em>algo que contar.</em></h2></div><p>De hackathones a herramientas de datos: cinco formas de resolver retos con software.</p></div>
+      <div class="project-list">
+        <article class="project" id="heypey">
+          <div class="project-media heypey"><div class="screen"><img src="assets/heypey-captura.webp" width="1300" height="643" loading="lazy" alt="Captura de HeyPEY con el importe del cobro, el código QR y la confirmación del pago"></div><span class="media-label">HeyPEY · pantalla del proyecto</span></div>
+          <div class="project-copy"><p class="project-context">Cursor Hackathon · Pagos</p><h3>HeyPEY</h3><p>Una interfaz para preparar cobros por voz o teclado. El comerciante revisa el monto y el cliente confirma con una palabra que aparece solo después de verificar el pago.</p><ul class="project-tags" aria-label="Tecnologías"><li>React</li><li>TypeScript</li><li>Supabase</li></ul><div class="project-links"><a class="project-link" href="https://github.com/AlanRLG/HeyPey" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a><a class="project-link" href="https://copiloto-zeroui.vercel.app/demo" target="_blank" rel="noopener noreferrer">Ver demo en vivo <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="project" id="kyp">
+          <div class="project-media kyp"><div class="screen"><img src="assets/kyp-captura.png" width="1850" height="925" loading="lazy" alt="Captura de KYP con una tabla de proveedores, casos, riesgos y montos"></div><span class="media-label">KYP · pantalla del proyecto</span></div>
+          <div class="project-copy"><p class="project-context">Aplicación web · Verificación</p><h3>KYP</h3><p>Una herramienta para revisar proveedores y respaldar decisiones de pago. Su interfaz organiza casos, niveles de riesgo y evidencia en una bandeja fácil de consultar.</p><ul class="project-tags" aria-label="Áreas del proyecto"><li>Verificación</li><li>Gestión de casos</li><li>Interfaz web</li></ul><div class="project-links"><a class="project-link" href="https://github.com/sanchezramirezoswaldo316-svg/KYP-Hackaton-" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a><a class="project-link" href="https://kyp-hackaton.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo en vivo <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="project" id="clearhope">
+          <div class="project-media clearhope"><div class="screen"><img src="assets/unidos-captura.webp" width="1300" height="645" loading="lazy" alt="Captura de Unidos por México con una campaña de ayuda humanitaria"></div><div class="team-photo"><img src="assets/monad-equipo.jpg" width="600" height="450" loading="lazy" alt="Alan con su equipo en Monad Blitz México"></div><span class="media-label">Unidos por México · pantalla de ClearHope</span></div>
+          <div class="project-copy"><p class="project-context">Monad Blitz Hackathon · Web3</p><h3>ClearHope</h3><p>Una aplicación desarrollada en un hackathon de fin de semana. La interfaz conecta una experiencia de ayuda humanitaria con integración de wallet y contratos inteligentes en Monad.</p><ul class="project-tags" aria-label="Tecnologías"><li>React</li><li>TypeScript</li><li>Web3</li></ul><div class="project-links"><a class="project-link" href="https://github.com/AlanRLG/solidario-mexico" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a><a class="project-link" href="https://solidario-mexico.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo en vivo <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="project" id="simulador">
+          <div class="project-media simulator"><div class="screen"><img src="assets/simulador-captura.png" width="1850" height="925" loading="lazy" alt="Captura del simulador con gráficas de distribución Bernoulli y resultados numéricos"></div><span class="media-label">Simulador · pantalla del proyecto</span></div>
+          <div class="project-copy"><p class="project-context">Proyecto académico · Estadística</p><h3>Simulador de distribuciones</h3><p>Una herramienta interactiva para explorar distribuciones de probabilidad. FastAPI realiza los cálculos y React compara los resultados simulados con los teóricos en tiempo real.</p><ul class="project-tags" aria-label="Tecnologías"><li>React</li><li>FastAPI</li></ul><div class="project-links"><a class="project-link" href="https://github.com/AlanRLG/Distribuciones-de-Probabilidad" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a><a class="project-link" href="https://distribuciones-de-probabilidad-esco.vercel.app" target="_blank" rel="noopener noreferrer">Ver demo en vivo <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+        <article class="project" id="aquanexus">
+          <div class="project-media aqua"><div class="screen"><img src="assets/aquacredits-captura.png" width="1850" height="925" loading="lazy" alt="Captura de AquaCredits con ranking de oportunidades hídricas y filtros de búsqueda"></div><span class="media-label">AquaCredits · pantalla del proyecto</span></div>
+          <div class="project-copy"><p class="project-context">START2026 Hackathon · Recursos hídricos</p><h3>AquaNexus</h3><p>Una plataforma para visualizar y gestionar datos relacionados con el agua. Combina mapas interactivos con una capa de datos para explorar oportunidades y recursos.</p><ul class="project-tags" aria-label="Tecnologías"><li>Django</li><li>React</li><li>Supabase</li><li>Mapbox</li></ul><div class="project-links"><a class="project-link" href="https://github.com/Axl5136/Hackaton-proyect-START2026" target="_blank" rel="noopener noreferrer">Ver código en GitHub <span aria-hidden="true">↗</span></a></div></div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about shell" id="sobre-mi" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="section-note">Un poco sobre mí</p>
+        <h2 id="about-title">Me gusta entender<br><em>cómo funciona todo.</em></h2>
+        <p>Voy a mitad de la carrera en la ESCOM del IPN. Me atrae el desarrollo full-stack y los sistemas que conectan hardware, datos y software, de la lógica digital en el laboratorio a las aplicaciones web.</p>
+        <p>Mis proyectos nacen de clases, hackathones y curiosidad. Busco aprender con un equipo y aportar soluciones bien pensadas.</p>
+        <div class="about-facts"><div><span>Base</span><strong>Ciudad de México</strong></div><div><span>Formación</span><strong>ESCOM · IPN</strong></div><div><span>Idiomas</span><strong>Español e inglés intermedio-avanzado</strong></div></div>
+      </div>
+      <div class="photo-deck">
+        <button class="photo-deck-stage" id="photoDeck" type="button" aria-label="Ver siguiente foto. Mostrando: Con Brais Moure (MoureDev), divulgador de tecnología">
+          <span class="photo-card" data-depth="0" aria-hidden="true"><img src="assets/alan-raiola.jpg" width="600" height="1067" loading="lazy" alt=""></span>
+          <span class="photo-card" data-depth="1" aria-hidden="true"><img src="assets/monad-polaroid.jpg" width="600" height="1066" loading="lazy" alt=""></span>
+          <span class="photo-card" data-depth="2" aria-hidden="true"><img src="assets/alan-google.jpg" width="600" height="1066" loading="lazy" alt=""></span>
+        </button>
+        <div class="photo-deck-meta"><p id="photoDeckCaption">Con Brais Moure (MoureDev), divulgador de tecnología.</p><span id="photoDeckCount">01 / 03</span></div>
+        <p class="photo-deck-hint">Haz clic en las fotos para ver la siguiente.</p>
+      </div>
+    </section>
+
+    <section class="technology" id="tecnologias" aria-labelledby="tech-title">
+      <div class="tech-intro shell"><h2 id="tech-title">Las herramientas cambian.<br><em>Las buenas ideas permanecen.</em></h2><p>Trabajo en distintas capas de un producto. Estas son algunas de las tecnologías con las que he construido mis proyectos.</p></div>
+      <div class="tech-bands" aria-label="Tecnologías con las que trabajo">
+      <div class="tech-band"><div class="tech-track" role="list"><span role="listitem"><img src="assets/icons/react.svg" width="36" height="36" alt="">React</span><span role="listitem"><img src="assets/icons/typescript.svg" width="36" height="36" alt="">TypeScript</span><span role="listitem"><img src="assets/icons/python.svg" width="36" height="36" alt="">Python</span><span role="listitem"><img src="assets/icons/django.svg" width="36" height="36" alt="">Django</span><span role="listitem"><img src="assets/icons/fastapi.svg" width="36" height="36" alt="">FastAPI</span><span role="listitem"><img src="assets/icons/nodedotjs.svg" width="36" height="36" alt="">Node.js</span></div><div class="tech-track" aria-hidden="true"><span><img src="assets/icons/react.svg" width="36" height="36" alt="">React</span><span><img src="assets/icons/typescript.svg" width="36" height="36" alt="">TypeScript</span><span><img src="assets/icons/python.svg" width="36" height="36" alt="">Python</span><span><img src="assets/icons/django.svg" width="36" height="36" alt="">Django</span><span><img src="assets/icons/fastapi.svg" width="36" height="36" alt="">FastAPI</span><span><img src="assets/icons/nodedotjs.svg" width="36" height="36" alt="">Node.js</span></div></div>
+      <div class="tech-band tech-band-reverse"><div class="tech-track" role="list"><span role="listitem"><img src="assets/icons/microsoftsqlserver.svg" width="36" height="36" alt="">SQL Server</span><span role="listitem"><img src="assets/icons/supabase.svg" width="36" height="36" alt="">Supabase</span><span role="listitem"><img src="assets/icons/mapbox.svg" width="36" height="36" alt="">Mapbox</span><span role="listitem"><img src="assets/icons/git.svg" width="36" height="36" alt="">Git</span><span role="listitem"><img src="assets/icons/googleearthengine.svg" width="36" height="36" alt="">Google Earth Engine</span><span role="listitem"><img src="assets/icons/amazonaws.svg" width="36" height="36" alt="">AWS</span></div><div class="tech-track" aria-hidden="true"><span><img src="assets/icons/microsoftsqlserver.svg" width="36" height="36" alt="">SQL Server</span><span><img src="assets/icons/supabase.svg" width="36" height="36" alt="">Supabase</span><span><img src="assets/icons/mapbox.svg" width="36" height="36" alt="">Mapbox</span><span><img src="assets/icons/git.svg" width="36" height="36" alt="">Git</span><span><img src="assets/icons/googleearthengine.svg" width="36" height="36" alt="">Google Earth Engine</span><span><img src="assets/icons/amazonaws.svg" width="36" height="36" alt="">AWS</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact shell" id="contacto" aria-labelledby="contact-title"><p class="section-note">El siguiente proyecto</p><h2 id="contact-title">¿Construimos<br><em>algo útil juntos?</em></h2><p>Estoy abierto a prácticas y oportunidades de medio tiempo en desarrollo de software en Ciudad de México. Puedes conocer mi trabajo en GitHub, conectar conmigo en LinkedIn o escribirme por correo.</p><div class="contact-links"><a class="contact-link" href="https://github.com/AlanRLG" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="contact-link" href="https://www.linkedin.com/in/alan-rodrigo-leaños-gutiérrez-259047399/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a class="contact-link" href="mailto:leanos.gutierrez.alanrodrigo@gmail.com">leanos.gutierrez.alanrodrigo@gmail.com <span aria-hidden="true">↗</span></a></div></section>
+  </main>
+  <footer class="site-footer shell"><span>© 2026 Alan Rodrigo Leaños</span><span>Hecho con curiosidad en Ciudad de México.</span><a href="#inicio">Volver arriba ↑</a></footer>
+</body>
+</html>
